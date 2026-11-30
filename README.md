@@ -12,8 +12,8 @@
 <p align="center"><b>A free Windows app that turns your Kindle books into EPUB files in one step. No Calibre, no command line.</b></p>
 
 <p align="center">
-  <a href="https://anzu.ilien.dev/"><img alt="Website: anzu.ilien.dev" src="https://img.shields.io/badge/website-anzu.ilien.dev-fff27a?style=flat-square&labelColor=15161a"></a>
-  <a href="https://github.com/ilien-dev/anzu/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ilien-dev/anzu?style=flat-square&color=fff27a&labelColor=15161a&label=download"></a>
+  <a href="https://anzu.illien.dev/"><img alt="Website: anzu.illien.dev" src="https://img.shields.io/badge/website-anzu.illien.dev-fff27a?style=flat-square&labelColor=15161a"></a>
+  <a href="https://github.com/illien-dev/anzu/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/illien-dev/anzu?style=flat-square&color=fff27a&labelColor=15161a&label=download"></a>
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-15161a?style=flat-square">
   <a href="LICENSE"><img alt="License: GPL-3.0-or-later" src="https://img.shields.io/badge/license-GPL--3.0-15161a?style=flat-square"></a>
 </p>
@@ -34,7 +34,7 @@ locks Kindle books to its own apps with DRM, a copy protection. Moving to a Kobo
 reading on your phone? Anzu finds the books you downloaded with the Kindle app on your
 Windows PC, removes that lock and saves each one as an EPUB, the format almost every other
 e-reader opens. One window, one button, no Calibre. You can try the real app with sample
-books on the [website](https://anzu.ilien.dev/).
+books on the [website](https://anzu.illien.dev/).
 
 ## Use it responsibly
 
@@ -99,7 +99,7 @@ ticked ones become EPUB. More in the
 > tool before it uses it.
 
 1. Download the file whose name ends in `setup.exe` from the
-   [latest release](https://github.com/ilien-dev/anzu/releases/latest).
+   [latest release](https://github.com/illien-dev/anzu/releases/latest).
 2. Open it and follow the steps. It does not ask for administrator rights.
 3. Windows may show “Windows protected your PC” the first time, because the installer is
    not signed yet. Choose “More info”, then “Run anyway”.
@@ -183,7 +183,7 @@ In Mesopotamian myth, Anzu is the bird that stole the Tablet of Destinies from t
 The logo is a block that turns into lines of text: a locked book becoming an EPUB.
 
 I made Anzu for myself, to practise English with the books I read in
-[Ogmios](https://github.com/ilien-dev/ogmios), another app of mine. It was never meant to
+[Ogmios](https://github.com/illien-dev/ogmios), another app of mine. It was never meant to
 pass books on to anyone else.
 
 **For the curious:** how it is built, its known limits, the credits and how to build it

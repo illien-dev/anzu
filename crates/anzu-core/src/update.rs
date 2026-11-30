@@ -16,7 +16,7 @@ use sha2::{Digest, Sha256};
 use crate::{Error, releases};
 
 /// The latest published release of Anzu. Drafts and pre-releases are never returned here.
-pub const LATEST_URL: &str = "https://api.github.com/repos/ilien-dev/anzu/releases/latest";
+pub const LATEST_URL: &str = "https://api.github.com/repos/illien-dev/anzu/releases/latest";
 /// The asset of a release that installs it: `anzu-<version>-windows-x64-setup.exe`.
 pub const SETUP_SUFFIX: &str = "-windows-x64-setup.exe";
 /// The arguments that make the downloaded installer update the installation in `dir`
@@ -261,7 +261,7 @@ mod tests {
 
     fn release(tag: &str, assets: &str) -> String {
         format!(
-            r#"{{"tag_name":"{tag}","html_url":"https://github.com/ilien-dev/anzu/releases/tag/{tag}","draft":false,"prerelease":false,"assets":[{assets}]}}"#
+            r#"{{"tag_name":"{tag}","html_url":"https://github.com/illien-dev/anzu/releases/tag/{tag}","draft":false,"prerelease":false,"assets":[{assets}]}}"#
         )
     }
 

@@ -161,11 +161,11 @@ pub fn register(dir: &Path, version: &str) -> Result<(), Error> {
     for (name, value) in [
         ("DisplayName", "Anzu".to_string()),
         ("DisplayVersion", version.to_string()),
-        ("Publisher", "ilien-dev".to_string()),
+        ("Publisher", "illien-dev".to_string()),
         ("DisplayIcon", exe_text.clone()),
         ("InstallLocation", dir.display().to_string()),
         ("UninstallString", format!("\"{exe_text}\" --uninstall")),
-        ("URLInfoAbout", "https://github.com/ilien-dev/anzu".to_string()),
+        ("URLInfoAbout", "https://github.com/illien-dev/anzu".to_string()),
     ] {
         key.set_string(name, value).map_err(failed)?;
     }

@@ -17,8 +17,8 @@ maintaining it.
 
 ## Before you start
 
-- **Search first.** Look through the [open pull requests](https://github.com/ilien-dev/anzu/pulls)
-  and the [issues](https://github.com/ilien-dev/anzu/issues), open and closed. Someone may
+- **Search first.** Look through the [open pull requests](https://github.com/illien-dev/anzu/pulls)
+  and the [issues](https://github.com/illien-dev/anzu/issues), open and closed. Someone may
   already be working on the same feature, or it may have been discussed and declined.
   If you find it, add to that conversation instead of starting a new one.
 - **For anything bigger than a small fix, open an issue first** and wait for an answer.
