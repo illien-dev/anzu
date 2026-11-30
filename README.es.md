@@ -12,8 +12,8 @@
 <p align="center"><b>Una app gratuita para Windows que convierte tus libros de Kindle en archivos EPUB en un solo paso. Sin Calibre y sin línea de comandos.</b></p>
 
 <p align="center">
-  <a href="https://anzu.ilien.dev/es/"><img alt="Sitio web: anzu.ilien.dev" src="https://img.shields.io/badge/sitio%20web-anzu.ilien.dev-fff27a?style=flat-square&labelColor=15161a"></a>
-  <a href="https://github.com/ilien-dev/anzu/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/ilien-dev/anzu?style=flat-square&color=fff27a&labelColor=15161a&label=descargar"></a>
+  <a href="https://anzu.illien.dev/es/"><img alt="Sitio web: anzu.illien.dev" src="https://img.shields.io/badge/sitio%20web-anzu.illien.dev-fff27a?style=flat-square&labelColor=15161a"></a>
+  <a href="https://github.com/illien-dev/anzu/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/illien-dev/anzu?style=flat-square&color=fff27a&labelColor=15161a&label=descargar"></a>
   <img alt="Windows 10 y 11" src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-15161a?style=flat-square">
   <a href="LICENSE"><img alt="Licencia: GPL-3.0-or-later" src="https://img.shields.io/badge/licencia-GPL--3.0-15161a?style=flat-square"></a>
 </p>
@@ -35,7 +35,7 @@ anticopia. ¿Te pasas a un Kobo o lees en el móvil? Anzu encuentra los libros q
 descargaste con la app de Kindle en tu PC con Windows, quita ese candado y guarda cada uno
 como EPUB, el formato que abre casi cualquier otro lector. Una ventana, un botón, sin
 Calibre. Puedes probar la app real con libros de ejemplo en el
-[sitio web](https://anzu.ilien.dev/es/).
+[sitio web](https://anzu.illien.dev/es/).
 
 ## Úsala con responsabilidad
 
@@ -102,7 +102,7 @@ marcados se vuelven EPUB. Más en el
 > revisar la herramienta de desbloqueo antes de usarla.
 
 1. Descarga el archivo cuyo nombre termina en `setup.exe` desde la
-   [última versión](https://github.com/ilien-dev/anzu/releases/latest).
+   [última versión](https://github.com/illien-dev/anzu/releases/latest).
 2. Ábrelo y sigue los pasos. No pide permisos de administrador.
 3. La primera vez, Windows puede mostrar “Windows protegió tu PC”, porque el instalador aún
    no está firmado. Elige “Más información” y luego “Ejecutar de todas formas”.
@@ -187,7 +187,7 @@ Destinos. El logo es un bloque que se convierte en líneas de texto: un libro bl
 se vuelve EPUB.
 
 Hice Anzu para mí, para practicar inglés con los libros que leo en
-[Ogmios](https://github.com/ilien-dev/ogmios), otra app mía. Nunca fue pensada para pasar
+[Ogmios](https://github.com/illien-dev/ogmios), otra app mía. Nunca fue pensada para pasar
 libros a nadie más.
 
 **Para los curiosos:** cómo está hecha, sus límites conocidos, los créditos y cómo compilarla

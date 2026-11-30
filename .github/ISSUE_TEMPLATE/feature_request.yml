@@ -6,8 +6,8 @@ body:
     attributes:
       value: |
         One idea per issue. Anzu converts books from the Microsoft Store Kindle app to EPUB for people who are not technical;
-        ideas outside that purpose will be declined. Read [PRODUCT.md](https://github.com/ilien-dev/anzu/blob/main/PRODUCT.md) and search the
-        [issues](https://github.com/ilien-dev/anzu/issues?q=is%3Aissue) and [pull requests](https://github.com/ilien-dev/anzu/pulls?q=is%3Apr) first.
+        ideas outside that purpose will be declined. Read [PRODUCT.md](https://github.com/illien-dev/anzu/blob/main/PRODUCT.md) and search the
+        [issues](https://github.com/illien-dev/anzu/issues?q=is%3Aissue) and [pull requests](https://github.com/illien-dev/anzu/pulls?q=is%3Apr) first.
   - type: textarea
     id: problem
     attributes:

@@ -15,8 +15,8 @@ two disagree, follow `CONTRIBUTING.md` and point out the difference.
   rejected.
 - Search for the same work before writing anything:
   ```
-  gh pr list --repo ilien-dev/anzu --state all --search "<keywords>"
-  gh issue list --repo ilien-dev/anzu --state all --search "<keywords>"
+  gh pr list --repo illien-dev/anzu --state all --search "<keywords>"
+  gh issue list --repo illien-dev/anzu --state all --search "<keywords>"
   ```
   If a PR or issue already covers it, report it to the user instead of duplicating it.
 

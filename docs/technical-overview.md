@@ -115,7 +115,7 @@ GitHub:
 |---|---|---|
 | `api.github.com/repos/Satsuoni/DeDRM_tools/releases` | Before each unlock | The latest releases of the unlock tool, to check compatibility |
 | The tool's release asset | When the cached tool is missing or out of date | The tool's archive, verified against its SHA-256 hash |
-| `api.github.com/repos/ilien-dev/anzu/releases/latest` | 30 s after start, then every hour | Whether a new version of Anzu exists |
+| `api.github.com/repos/illien-dev/anzu/releases/latest` | 30 s after start, then every hour | Whether a new version of Anzu exists |
 
 None of them carries your books, your keys or anything about your library. Converting
 books that are already unlocked needs no connection at all.
@@ -153,7 +153,7 @@ The executable ends up in `target\release\anzu.exe`.
 | `anzu` | Interface (`egui`) and command line |
 | `anzu-web` | The interface compiled to WebAssembly for the demo on the website |
 
-The website lives in the `site/` submodule ([ilien-dev/anzu-site](https://github.com/ilien-dev/anzu-site)).
+The website lives in the `site/` submodule ([illien-dev/anzu-site](https://github.com/illien-dev/anzu-site)).
 `PRODUCT.md` and `.impeccable/` hold the product context and the design direction of the
 interface. `CONTRIBUTING.md` explains how to propose a change.
 

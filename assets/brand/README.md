@@ -67,4 +67,4 @@ In lockups the name is outlined, so it needs no font installed.
 
 Before public use as a trademark, do a professional trademark search.
 
-Identity made with [kothar](https://github.com/ilien-dev/kothar).
+Identity made with [kothar](https://github.com/illien-dev/kothar).
