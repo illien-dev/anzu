@@ -184,15 +184,38 @@ fn visuals(p: Palette, dark: bool) -> egui::Visuals {
     v
 }
 
+/// The files of the typefaces.
+#[cfg(not(target_arch = "wasm32"))]
+mod typefaces {
+    pub const INTER: &[u8] = include_bytes!("../../assets/fonts/Inter-Regular.otf");
+    pub const INTER_SEMIBOLD: &[u8] = include_bytes!("../../assets/fonts/Inter-SemiBold.otf");
+    pub const SPACE_GROTESK_BOLD: &[u8] = include_bytes!("../../assets/fonts/SpaceGrotesk-Bold.ttf");
+}
+
+/// The web demo downloads them with the page, so it carries a cut of each one with Latin-1
+/// and the punctuation of the interface. It leaves out egui's own fonts as well: only the
+/// log uses one of them, Hack, which has its cut here. `assets/fonts/web/README.md` says
+/// how the cuts are made.
+#[cfg(target_arch = "wasm32")]
+mod typefaces {
+    pub const INTER: &[u8] = include_bytes!("../../assets/fonts/web/Inter-Regular.otf");
+    pub const INTER_SEMIBOLD: &[u8] = include_bytes!("../../assets/fonts/web/Inter-SemiBold.otf");
+    pub const SPACE_GROTESK_BOLD: &[u8] = include_bytes!("../../assets/fonts/web/SpaceGrotesk-Bold.ttf");
+    pub const HACK: &[u8] = include_bytes!("../../assets/fonts/web/Hack-Regular.ttf");
+}
+
 /// Registers the typefaces, the colours of both themes and the spacing. Once, at start-up.
 pub fn install(ctx: &egui::Context) {
     let mut fonts = egui::FontDefinitions::default();
     let font = |bytes: &'static [u8]| Arc::new(egui::FontData::from_static(bytes));
-    fonts.font_data.insert("inter".to_owned(), font(include_bytes!("../../assets/fonts/Inter-Regular.otf")));
-    fonts.font_data.insert("inter-semibold".to_owned(), font(include_bytes!("../../assets/fonts/Inter-SemiBold.otf")));
-    fonts
-        .font_data
-        .insert("space-grotesk-bold".to_owned(), font(include_bytes!("../../assets/fonts/SpaceGrotesk-Bold.ttf")));
+    fonts.font_data.insert("inter".to_owned(), font(typefaces::INTER));
+    fonts.font_data.insert("inter-semibold".to_owned(), font(typefaces::INTER_SEMIBOLD));
+    fonts.font_data.insert("space-grotesk-bold".to_owned(), font(typefaces::SPACE_GROTESK_BOLD));
+    #[cfg(target_arch = "wasm32")]
+    {
+        fonts.font_data.insert("hack".to_owned(), font(typefaces::HACK));
+        fonts.families.entry(FontFamily::Monospace).or_default().push("hack".to_owned());
+    }
     fonts.families.entry(FontFamily::Proportional).or_default().insert(0, "inter".to_owned());
     // Each family falls back to Inter, then to egui's own fonts, for the characters it lacks.
     let fallback = fonts.families.get(&FontFamily::Proportional).cloned().unwrap_or_default();

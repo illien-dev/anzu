@@ -6,8 +6,14 @@ license.workspace = true
 
 [dependencies]
 thiserror = "2.0.21"
-zip = "9.5.1"
 
 [dev-dependencies]
 roxmltree = "0.21.2"
 tempfile = "3.27.0"
+
+[target."cfg(not(target_arch = \"wasm32\"))".dependencies]
+zip = "9.5.1"
+
+# The web demo only writes and reads EPUB files, which are deflated.
+[target."cfg(target_arch = \"wasm32\")".dependencies]
+zip = { version = "9.5.1", default-features = false, features = ["deflate-flate2-zlib-rs"] }
